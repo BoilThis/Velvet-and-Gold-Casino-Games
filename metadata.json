@@ -1,0 +1,6 @@
+{
+  "name": "Velvet & Gold",
+  "description": "Mythic boutique slot arcade featuring four original realms—Sunken Coral Kingdom, Obsidian Magma Core, Venetian Masquerade, and Moonlit Alchemy Bloom—with custom 3D art and interactive bonus rounds.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

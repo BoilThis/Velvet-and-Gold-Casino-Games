@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">Velvet &amp; Gold</string>
+    <string name="lobby_subtitle">MYTHIC BOUTIQUE ARCADE</string>
+    <string name="daily_bonus_title">Daily Prize Wheel</string>
+    <string name="daily_bonus_ready">SPIN NOW</string>
+    <string name="cashier_vault_title">Cashier &amp; VIP Vault</string>
+    <string name="courtesy_refill_label">Courtesy House Refill ($250.00)</string>
+    <string name="entertainment_disclaimer">Virtual credits only • For entertainment • No real-money gambling</string>
+    <string name="spin_label">SPIN</string>
+    <string name="stop_label">STOP</string>
+    <string name="auto_label">AUTO</string>
+    <string name="max_bet_label">MAX</string>
+    <string name="paytable_title">Cabinet Rules &amp; Paytable</string>
+</resources>
